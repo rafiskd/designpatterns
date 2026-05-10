@@ -1,0 +1,9 @@
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\config\KafkaConfig.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\entity\InventoryDetails.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\InventoryServiceApplication.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\listener\InventoryListener.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\listener\PaymentStatusListener.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\messaging\InventoryReserveProducer.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\repository\InventoryRepository.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\service\InventoryService.java
+D:\saga-demo-workspace\saga-choreography-main\inventory-service\src\main\java\com\telstraacademy\utils\enums\InventoryStatus.java

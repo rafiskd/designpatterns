@@ -1,0 +1,10 @@
+com\telstraacademy\utils\enums\InventoryStatus.class
+com\telstraacademy\InventoryServiceApplication.class
+com\telstraacademy\repository\InventoryRepository.class
+com\telstraacademy\entity\InventoryDetails$InventoryDetailsBuilder.class
+com\telstraacademy\service\InventoryService.class
+com\telstraacademy\listener\InventoryListener.class
+com\telstraacademy\entity\InventoryDetails.class
+com\telstraacademy\listener\PaymentStatusListener.class
+com\telstraacademy\messaging\InventoryReserveProducer.class
+com\telstraacademy\config\KafkaConfig.class

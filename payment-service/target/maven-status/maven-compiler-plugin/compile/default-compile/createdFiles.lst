@@ -1,0 +1,5 @@
+com\telstraacademy\listener\InventoryReserveEventConsumer.class
+com\telstraacademy\exception\PaymentServiceException.class
+com\telstraacademy\PaymentServiceApplication.class
+com\telstraacademy\PaymentEventsProducer.class
+com\telstraacademy\service\PaymentService.class

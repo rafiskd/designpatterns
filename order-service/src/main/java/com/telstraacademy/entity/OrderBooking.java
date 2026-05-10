@@ -1,0 +1,25 @@
+package com.telstraacademy.entity;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.Instant;
+import java.util.List;
+
+@Entity
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class OrderBooking {
+  @Id
+  private Long id;
+  private String bookingCode;
+  private String inventoryName;
+  private String inventoryIds;
+  private String userId;
+  private String status; // PENDING, CONFIRMED, CANCELLED
+  private Instant createdAt;
+  private long amount;
+
+  }
